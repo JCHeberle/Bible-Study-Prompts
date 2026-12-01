@@ -181,8 +181,8 @@ stand as unverified and do not count toward a proposal's approval.
 - **ID:** KB009
 - **Facet of:** none
 - **Greek keys:** μονογενής, γεννάω, γινώσκω, συνέρχομαι, καλέω, πιστεύω, ἐπισκιάζω
-- **Hebrew keys:** יָחִיד
-- **Verse keys:** Gen 16:15, 22:2; Luke 1:31, 1:32, 1:34, 1:35, 1:38, 1:45, 7:12, 8:42, 9:38; Matt 1:18, 1:20, 1:23, 1:25; John 1:14, 1:18, 3:16, 3:18; Heb 11:17; 1 John 4:9
+- **Hebrew keys:** יָחִיד, יְחִידְךָ
+- **Verse keys:** Gen 16:15; 22:2; Luke 1:31; 1:32; 1:34; 1:35; 1:38; 1:45; 7:12; 8:42; 9:38; Matt 1:18; 1:20; 1:23; 1:25; John 1:14; 1:18; 3:16; 3:18; Heb 11:17; 1 John 4:9
 - **Kind:** closure
 - **Claim:** Monogenēs means the only one of his kind: the dictionary files it under one sense — "pertaining to what is unique in the sense of being the only one of the same kind or class" — at all nine of its places, said of the Son (John 1:14; 3:16), of only children (Luke 7:12; 8:42; 9:38), and of Isaac, who was not Abraham's only-born (Gen 16:15; Heb 11:17), so the word itself carries no begetting; and — as a hearing beside the word, on Matthew's and Luke's own texts — the unique Son of John's Gospel is the one they show conceived of the Holy Spirit — "the Child who has been conceived in her is of the Holy Spirit" (Matt 1:20), "for that reason also the holy Child will be called the Son of God" (Luke 1:35) — believed by his mother (Luke 1:45).
 - **The chain:**
@@ -212,7 +212,7 @@ stand as unverified and do not count toward a proposal's approval.
 - **ID:** KB010
 - **Facet of:** none
 - **Greek keys:** λόγος, γίνομαι, πρός, ἐξηγέομαι, προγινώσκω
-- **Verse keys:** John 1:1, 1:2, 1:3, 1:10, 1:14, 1:15, 1:18, 2:9, 6:38, 6:62, 8:58, 14:28, 16:28, 17:3, 17:5, 20:17; 1 John 1:1, 1:2, 1:3; Rev 19:13; Mark 12:29; 1 Cor 8:6; 1 Tim 2:5; 1 Pet 1:20; Acts 2:22, 2:36
+- **Verse keys:** John 1:1; 1:2; 1:3; 1:10; 1:14; 1:15; 1:18; 2:9; 6:38; 6:62; 8:58; 14:28; 16:28; 17:3; 17:5; 20:17; 1 John 1:1; 1:2; 1:3; Rev 19:13; Mark 12:29; 1 Cor 8:6; 1 Tim 2:5; 1 Pet 1:20; Acts 2:22; 2:36
 - **Kind:** closure
 - **Claim:** Ὁ λόγος in John is a title for a person — the one who was in the beginning, in association with God (πρὸς τὸν θεόν), with θεός predicated of him, through whom all things came into being, and who himself became flesh; who speaks in the first person of the glory he had with the Father before the world was; and who was heard, seen, and touched as the eternal life that was with the Father and was revealed — so "the Word" names Jesus' own prior reality, his history rather than his blueprint, and the Son in the flesh is that same one, not the product of a plan.
 - **The chain:**
@@ -259,8 +259,8 @@ stand as unverified and do not count toward a proposal's approval.
 
 - **ID:** KB012
 - **Facet of:** *none*
-- **Hebrew keys:** וְאָנֹכִי שָׁלוּחַ אֵלַיִךְ קָשֶׁה
-- **Verse keys:** 1 Kings 14:6
+- **Hebrew keys:** וְאָנֹכִי שָׁלוּחַ אֵלַיִךְ, שָׁלוּחַ
+- **Verse keys:** 1 Kgs 14:6
 - **Kind:** datum
 - **Claim:** From the root שלח, Biblical Hebrew names the sent person himself by the verb's
   passive participle, not by an agent noun: Ahijah names himself שָׁלוּחַ,
@@ -374,8 +374,8 @@ stand as unverified and do not count toward a proposal's approval.
 
 - **ID:** KB013
 - **Facet of:** none
-- **Hebrew keys:** עִלָּי, עֶלְיוֹנִ֑ין, עֶ֝לְי֗וֹן
-- **Verse keys:** Daniel 7:13, 7:14, 7:18, 7:22, 7:25, 7:27; Psalm 89:27
+- **Hebrew keys:** עֶלְיוֹנִין, עִלָּי, עֶ֝לְי֗וֹן
+- **Verse keys:** Dan 7:13; 7:14; 7:18; 7:22; 7:25; 7:27; Psalm 89:27
 - **Kind:** datum
 - **Claim:** In Daniel the exalted title-forms both name God — עִלָּיָא, "the Most High" (Daniel 7:25), and עֶלְיוֹנִ֑ין, the plural form BDB files as "plural of God," which stands only inside "saints of the Most High" (Daniel 7:18, 22, 25, 27) — while the one like a son of man who approaches the Ancient of Days is given dominion, honor, and a kingdom (Daniel 7:13–14) and is never given the title; the singular עֶ֝לְי֗וֹן is predicated of the Davidic king only with its modifier standing, "of the kings of the earth" (Psalm 89:27).
 - **The chain:**
@@ -409,7 +409,7 @@ stand as unverified and do not count toward a proposal's approval.
 
 - **ID:** KB016
 - **Facet of:** none
-- **Greek keys:** ἀκηκόαμεν, ἑωράκαμεν, ἐθεασάμεθα, ἐψηλάφησαν, ἐφανερώθη, ἑωρακὼς, μεμαρτύρηκεν, ψηλαφήσατέ, θεωρεῖτε, σάρκα, ὀστέα
+- **Greek keys:** ψηλαφάω, ἀκηκόαμεν, ἑωράκαμεν, ἐθεασάμεθα, ἐψηλάφησαν, ἐφανερώθη, ἑωρακὼς, μεμαρτύρηκεν, ψηλαφήσατέ, θεωρεῖτε, σάρκα, ὀστέα
 - **Verse keys:** 1 John 1:1–3, 5; John 19:35; Luke 24:39
 
 - **Kind:** closure
@@ -555,6 +555,9 @@ stand as unverified and do not count toward a proposal's approval.
 ### Granville Sharp Neutered at Titus 2:13
 
 - **ID:** KB022
+- **Facet of:** none
+- **Greek keys:** τοῦ μεγάλου θεοῦ καὶ σωτῆρος ἡμῶν Ἰησοῦ Χριστοῦ
+- **Verse keys:** Titus 1:3; 1:4; 2:10; 2:13; 3:4; 3:6; 1 Tim 1:1; 2:5; 2 Pet 1:1
 - **Kind:** closure
 - **Claim:** Granville Sharp's rule does not determine the referent(s) of Titus 2:13's τοῦ μεγάλου θεοῦ καὶ σωτῆρος ἡμῶν Ἰησοῦ Χριστοῦ; the author's own article-usage across Titus is the nearer evidence. On that evidence the proposed reading is two persons — the great God, and our Savior Jesus Christ — with God-as-Savior (the Father) distinguished from Christ-as-Savior (the agent) as the letter itself distributes them.
 - **The chain:**
@@ -574,6 +577,9 @@ stand as unverified and do not count toward a proposal's approval.
 ### One God / One Mediator
 
 - **ID:** KB023
+- **Facet of:** none
+- **Greek keys:** ἄνθρωπος Χριστὸς Ἰησοῦς, εἷς θεός, εἷς μεσίτης
+- **Verse keys:** 1 Tim 1:1; 1:2; 1:15–17; 2:3–4; 2:5; 3:16; 6:13; 6:14–16
 - **Kind:** closure
 - **Claim:** In 1 Timothy, the εἷς θεός ("one God") and the εἷς μεσίτης ("one
   mediator") of 2:5 are not the same referent: the verse itself names the mediator
@@ -867,7 +873,7 @@ stand as unverified and do not count toward a proposal's approval.
 - **ID:** KB034
 - **Facet of:** *none*
 - **Greek keys:** οὐκ ἐλλογεῖται, τοῦτο ἐμοὶ ἐλλόγα, οὐ δικαιωθήσεται πᾶσα σάρξ, δικαιοῦντα τὸν ἀσεβῆ, δικαιωθέντες οὖν ἐκ πίστεως, θεὸς ὁ δικαιῶν
-- **Verse keys:** Rom 2:13; Rom 3:20; Rom 3:24; Rom 3:26; Rom 3:28; Rom 3:30; Rom 4:2; Rom 4:5; Rom 5:1; Rom 5:9; Rom 5:13; Rom 8:30; Rom 8:33; Gal 2:16; Gal 2:17; Gal 3:8; Gal 3:11; Gal 3:24; Gal 5:4; Titus 3:7; Phlm 18
+- **Verse keys:** Rom 2:13; Rom 3:20; Rom 3:24; Rom 3:26; Rom 3:28; Rom 3:30; Rom 4:2; Rom 4:5; Rom 5:1; Rom 5:9; Rom 5:13; Rom 8:30; Rom 8:33; Gal 2:16; Gal 2:17; Gal 3:8; Gal 3:11; Gal 3:24; Gal 5:4; Titus 3:7; Phlm 1:18
 - **Kind:** closure
 - **Claim:** In this set δικαιόω is filed at every occurrence under one sense — God's putting a person right with Himself ([34.46]) — never by works of the Law (Rom 3:20, 28; Gal 2:16) but by faith, as a gift by His grace through the redemption that is in Christ Jesus and by His blood (Rom 3:24; 5:9), with peace with God (Rom 5:1), salvation from wrath through Him (Rom 5:9), and heirship (Titus 3:7) as its named results, the same God who justified being the one who also glorified (Rom 8:30); and ἐλλογέω, the account word the stub pairs with it, stands only at Rom 5:13 — sin is not recorded where there is no law — and at Phlm 18 — Paul's "charge that to my account" — no verse in either word's distribution joins the two words, and no filing gives δικαιόω an account-clearing sense.
 - **The chain:**
@@ -902,6 +908,9 @@ stand as unverified and do not count toward a proposal's approval.
 ### Hamartian Echein (ἁμαρτίαν ἔχειν)
 
 - **ID:** KB035
+- **Facet of:** none
+- **Greek keys:** ἁμαρτίαν ἔχειν, πρόφασις
+- **Verse keys:** John 9:41; 15:22; 15:24; 19:11; 1 John 1:8; 1:9–10; 2:1
 - **Kind:** closure
 - **Claim:** In the supplied Johannine texts, ἁμαρτίαν ἔχειν ("to have sin") never
   denotes an unconditional, uniform state possessed apart from encounter; the texts
@@ -1084,6 +1093,9 @@ stand as unverified and do not count toward a proposal's approval.
 ### Redemption as Buying-Out (Exagorazō)
 
 - **ID:** KB040
+- **Facet of:** none
+- **Greek keys:** ἐξαγοράζω, ἐξηγόρασεν, ἐξαγοράσῃ
+- **Verse keys:** Gal 3:13; 3:14; 4:5; Acts 5:30; 10:39; 13:29; 1 Pet 2:24; Rom 6:6; 6:3
 - **Kind:** closure
 - **Claim:** Redemption is God's decisive buying-out of His people from under the curse of the law, accomplished through Christ's curse-bearing execution, with sonship — not mere pardon — as its goal.
 - **The chain:**
@@ -1161,7 +1173,7 @@ stand as unverified and do not count toward a proposal's approval.
 
 - **ID:** KB046
 - **Facet of:** none
-- **Greek keys:** συνεσταύρωμαι, συνεσταυρώθη, παλαιὸς ἄνθρωπος, ἐβαπτίσθημεν εἰς
+- **Greek keys:** συσταυρόω, συνεσταύρωμαι, συνεσταυρώθη, παλαιὸς ἄνθρωπος, ἐβαπτίσθημεν εἰς
 - **Verse keys:** Gal 2:19–20; Rom 6:3, 5–6; Col 3:9–10; 2 Cor 5:14
 - **Kind:** closure
 - **Claim:** The believer's old, independent self was executed with Christ — a completed co-crucifixion whose standing result is that the life now lived is not the old "I" resumed or improved but Christ living in the believer.
@@ -1172,7 +1184,7 @@ stand as unverified and do not count toward a proposal's approval.
   - Rom 6:5: εἰ γὰρ σύμφυτοι γεγόναμεν τῷ ὁμοιώματι τοῦ θανάτου αὐτοῦ, ἀλλὰ καὶ τῆς ἀναστάσεως ἐσόμεθα — grown together with the likeness of His death (perfect γεγόναμεν); the resurrection side is future (ἐσόμεθα). The executed old life is not the thing raised.
   - Col 3:9–10: ἀπεκδυσάμενοι τὸν παλαιὸν ἄνθρωπον ... καὶ ἐνδυσάμενοι τὸν νέον — the old man stripped off, the new put on: a change of clothing, not an alteration of the same garment.
   - 2 Cor 5:14: εἷς ὑπὲρ πάντων ἀπέθανεν, ἄρα οἱ πάντες ἀπέθανον — Paul's own inference drawn as fact: one died for all, *therefore* all died. The participation is a death undergone, not a status reckoned from a distance.
-- **The close (settled):** (1) Co-crucifixion with Christ is a completed act (perfect συνεσταύρωμαι) whose result stands — the independent "I" has been executed, not suspended. (2) What was executed is the old man — crucified (Rom 6:6) and stripped off (Col 3:9) — so the passage out of the old humanity runs by execution and new creation, and nothing in this chain relocates, repairs, or improves the old self. (3) The life that continues is not the old "I" resumed but Christ living in the believer (Gal 2:20), while bodily resurrection remains future (Rom 6:5). The transfer of the *person* from Adam into Christ is closed by the Transfer / Co-Location entry (pilot, 2026-10-18, pending its own promotion); this entry closes the road and the indwelling, and is consistent with it: the person is transferred; the old man is not.
+- **The close (settled):** (1) Co-crucifixion with Christ is a completed act (perfect συνεσταύρωμαι) whose result stands — the independent "I" has been executed, not suspended. (2) What was executed is the old man — crucified (Rom 6:6) and stripped off (Col 3:9) — so the passage out of the old humanity runs by execution and new creation, and nothing in this chain relocates, repairs, or improves the old self. (3) The life that continues is not the old "I" resumed but Christ living in the believer (Gal 2:20), while bodily resurrection remains future (Rom 6:5). The transfer of the *person* from Adam into Christ is closed by the Transfer / Co-Location entry at KB090; this entry closes the road and the indwelling, and is consistent with it: the person is transferred; the old man is not.
 - **Honesty clause:** (1) This chain quotes Gal 2:19–20's co-crucifixion and indwelling clauses; the verse's remaining clauses (death to law; the life in the flesh lived by faith in the Son who loved and gave Himself) stand in the Two Humanities closed set and are not re-quoted here — nothing in this close rests on them. (2) "Execution" in the title renders the crucifixion verbs' force for the old man; the texts' own word is *crucified* (συνεσταυρώθη). (3) The chain does not state how the Father animates the physical body (Rom 8:11 is not in this chain); the indwelling claim rests on ζῇ δὲ ἐν ἐμοὶ Χριστός alone.
 - **Rival chain (stated fairly):** (a) The improvement reading — the old self reformed by discipline over time. Answered: the verbs are executions and strippings (συνεσταυρώθη, aorist; ἀπεκδυσάμενοι, aorist), and the new man is created and put on (Col 3:10), not the old one renovated. (b) The legal-fiction reading — "crucified with" as a forensic metaphor under which nothing really died. Answered: Paul argues from it as fact (2 Cor 5:14's ἄρα, "therefore all died") and states its result (the body of sin rendered inoperative, Rom 6:6) and its present content (Christ living in the believer, Gal 2:20); a fiction renders nothing inoperative. (c) The relocation reading — this entry's own former wording, in which the self is moved intact from the old humanity into the new. Answered: what crosses is the person, by the transfer closed elsewhere; the old man is crucified on the road — Rom 6:6 and Col 3:9 give him no arrival.
 
@@ -1220,7 +1232,7 @@ stand as unverified and do not count toward a proposal's approval.
 - **Facet of:** *none*
 - **Greek keys:** πνεῦμα, πνοή, ψυχή, ψυχικός, σῶμα, σάρξ, καρδία, διαλογισμός, διάνοια, νοῦς, ὁ ἔσω ἄνθρωπος
 - **Hebrew keys:** רוּחַ, נֶפֶשׁ, לֵב, נְשָׁמָה, בָּשָׂר
-- **Verse keys:** Gen 2:7; Eccl 12:7; 1 Sam 1:15; Job 34:14; Job 34:15; Ps 51:10; Ps 51:17; Ps 84:2; Isa 26:9; Isa 42:5; Ezek 36:26; Mark 2:6–8; Mark 12:30; Matt 10:28; Matt 22:37; Luke 2:35; Luke 9:24; Luke 10:27; John 12:25; Rom 5:5; Rom 7:22; Rom 8:13; Rom 8:16; Rom 8:23; Rom 12:2; 1 Cor 2:11; 1 Cor 2:12; 1 Cor 2:14; 1 Cor 5:3; 1 Cor 5:5; 1 Cor 6:19; 1 Cor 7:34; 2 Cor 4:16; Col 2:5; Gal 4:6; Gal 5:16; Eph 3:16; 1 Thess 5:23; Acts 17:25; Prov 20:27; Heb 4:12; Jas 2:26; Jas 3:15; Jude 19; 1 Cor 15:44; 1 Cor 15:46
+- **Verse keys:** Gen 2:7; Eccl 12:7; 1 Sam 1:15; Job 34:14; Job 34:15; Ps 51:10; Ps 51:17; Ps 84:2; Isa 26:9; Isa 42:5; Ezek 36:26; Mark 2:6–8; Mark 12:30; Matt 10:28; Matt 22:37; Luke 2:35; Luke 9:24; Luke 10:27; John 12:25; Rom 5:5; Rom 7:22; Rom 8:13; Rom 8:16; Rom 8:23; Rom 12:2; 1 Cor 2:11; 1 Cor 2:12; 1 Cor 2:14; 1 Cor 5:3; 1 Cor 5:5; 1 Cor 6:19; 1 Cor 7:34; 2 Cor 4:16; Col 2:5; Gal 4:6; Gal 5:16; Eph 3:16; 1 Thess 5:23; Acts 17:25; Prov 20:27; Heb 4:12; Jas 2:26; Jas 3:15; Jude 1:19; 1 Cor 15:44; 1 Cor 15:46
 - **Kind:** datum
 - **Claim:** Spirit, soul, and body are real parts of one person, not rooms in him — the God of peace is prayed to sanctify the man *entirely* and keep him *complete*, spirit and soul and body (1 Thess 5:23); the parts are real enough to part at death, when the body without the spirit is a corpse (Jas 2:26); and no part is given an exclusive job of its own, because the words cross constantly — the thinking the diagrams assign to the soul is given to the heart (Heb 4:12), heart and soul alike are totaled under God's "all" in the commandment (Matt 22:37), and heart and spirit meet without ever being made the same word — the scribes reasoning in their hearts and Jesus knowing in His spirit in one scene (Mark 2:6–8), a new heart given and a new spirit put within in one gift (Ezek 36:26).
 - **The chain:**
@@ -1245,7 +1257,7 @@ stand as unverified and do not count toward a proposal's approval.
 
 - **ID:** KB088
 - **Facet of:** KB050
-- **Greek keys:** κοιμάω, κεκοίμηται, ἐκοιμήθη, κοιμηθέντας, κοιμηθησόμεθα
+- **Greek keys:** κοιμάομαι, κοιμάω, κεκοίμηται, ἐκοιμήθη, κοιμηθέντας, κοιμηθησόμεθα
 - **Verse keys:** John 11:11–14; Acts 7:60; 1 Thess 4:13–15; 1 Cor 15:51–52; Dan 12:2
 - **Kind:** closure
 - **Claim:** For those who die in the Lord, the texts' own name for their death is sleep — the body rests in the dust as one who will be woken, and in every use the sleep is bounded by a waking God performs: He will bring the sleepers with Jesus and raise the dead imperishable.
@@ -1283,7 +1295,7 @@ stand as unverified and do not count toward a proposal's approval.
 - **ID:** KB050
 - **Facet of:** none
 - **Facets:** KB088, KB089
-- **Greek keys:** κοιμάω, κεκοίμηται, ἐκοιμήθη, πνεῦμα, ψυχή, σὺν Χριστῷ
+- **Greek keys:** κοιμάομαι, κοιμάω, κεκοίμηται, ἐκοιμήθη, πνεῦμα, ψυχή, σὺν Χριστῷ
 - **Verse keys:** John 11:11–14; Acts 7:59–60; 1 Thess 4:13–15; 1 Cor 15:51–52; Dan 12:2; Luke 23:42–43; Phil 1:21–23; 2 Cor 5:6–8; Rev 6:9–10; Heb 12:22–23; Eccl 9:5, 10; Ps 146:4
 - **Subject distribution:** body: sleeps in the dust, is raised imperishable (Dan 12:2; 1 Cor 15:52); person: received by the Lord Jesus, with Christ, conscious and speaking (Acts 7:59; Phil 1:23; Rev 6:9–10)
 - **Kind:** facet-set
@@ -1317,7 +1329,7 @@ stand as unverified and do not count toward a proposal's approval.
 - **ID:** KB052
 - **Facet of:** none
 - **Greek keys:** ποιέω, χαρίζομαι, ὑπερυψόω, ταπεινόω, κενόω, ὑπακοή, στεφανόω, πάθημα, πάσχω, κληρονομέω, κληρονόμος, κληρονομία, συγκληρονόμος, συμπάσχω, συνδοξάζω, ὄνομα, τίθημι, υἱοθεσία, ἀνταπόδοσις, ἀπολαμβάνω
-- **Verse keys:** Acts 2:23–24, 2:30–36; Phil 2:6–11; Rom 5:19; Heb 5:8; Luke 24:26; Heb 1:2–4; Heb 2:7, 2:9–13, 2:17; Gal 3:18; Rom 8:14–18, 8:32; Col 3:24
+- **Verse keys:** Acts 2:23–24; 2:30–36; Phil 2:6–11; Rom 5:19; Heb 5:8; Luke 24:26; Heb 1:2–4; Heb 2:7; 2:9–13; 2:17; Gal 3:18; Rom 8:14–18; 8:32; Col 3:24
 - **Kind:** closure
 - **Claim:** The Son's lordship and name were God's grant, not His earnings — God made Him both Lord and Christ (Acts 2:36), and because He humbled Himself and became obedient to the point of death on a cross, God highly exalted Him and graciously gave Him the name which is above every name (Phil 2:8–9), and because of His suffering death He stands crowned with glory and honor (Heb 2:9); the inheritance runs the same way at the places named for Him and for Abraham — God appointed Him heir of all things (Heb 1:2), He has inherited a more excellent name (Heb 1:4), and the inheritance God granted to Abraham came by promise, expressly not out of law (Gal 3:18) — and we are included by the same Giver's same kind of act, not by any household law: God, who did not spare His own Son but delivered Him over for us all, will with Him freely give us all things (Rom 8:32), and if children, we are heirs of God and fellow heirs with Christ, if indeed we suffer with Him so that we may also be glorified with Him (Rom 8:17).
 - **The chain:**
@@ -1489,8 +1501,8 @@ stand as unverified and do not count toward a proposal's approval.
 
 - **ID:** KB058
 - **Facet of:** none
-- **Greek keys:** πνεῦμα ἅγιον ἐπελεύσεται ἐπὶ σέ; τὸ γεννώμενον ἅγιον; καταβῆναι τὸ πνεῦμα τὸ ἅγιον ἐπ᾽ αὐτόν; ἀρχόμενος ὡσεὶ ἐτῶν τριάκοντα; πνεῦμα κυρίου ἐπ᾽ ἐμὲ, ἔχρισέν με; ἀμνοῦ ἀμώμου καὶ ἀσπίλου; χωρὶς ἁμαρτίας; ἐνεφύσησεν, λάβετε πνεῦμα ἅγιον; γεννηθῇ ἄνωθεν; τὸ πνεῦμα ὅπου θέλει πνεῖ; λήμψεσθε δύναμιν ἐπελθόντος τοῦ ἁγίου πνεύματος ἐφ᾽ ὑμᾶς; ἐπλήσθησαν πάντες πνεύματος ἁγίου; τὴν ἐπαγγελίαν τοῦ πνεύματος τοῦ ἁγίου λαβὼν παρὰ τοῦ πατρός, ἐξέχεεν; ναὸς τοῦ ἐν ὑμῖν ἁγίου πνεύματός
-- **Hebrew keys:** וַיִּפַּח בְּאַפָּיו נִשְׁמַת חַיִּים; וּפְחִי בַּהֲרוּגִים הָאֵלֶּה וְיִחְיוּ; וַתָּבוֹא בָהֶם הָרוּחַ וַיִּחְיוּ; וְנָתַתִּי רוּחִי בָכֶם וִחְיִיתֶם
+- **Greek keys:** πνεῦμα ἅγιον ἐπελεύσεται ἐπὶ σέ, τὸ γεννώμενον ἅγιον, καταβῆναι τὸ πνεῦμα τὸ ἅγιον ἐπʼ αὐτόν, ἀρχόμενος ὡσεὶ ἐτῶν τριάκοντα, πνεῦμα κυρίου ἐπʼ ἐμὲ, ἔχρισέν με, ἀμνοῦ ἀμώμου καὶ ἀσπίλου, χωρὶς ἁμαρτίας, ἐνεφύσησεν, λάβετε πνεῦμα ἅγιον, γεννηθῇ ἄνωθεν, τὸ πνεῦμα ὅπου θέλει πνεῖ, λήμψεσθε δύναμιν ἐπελθόντος τοῦ ἁγίου πνεύματος ἐφʼ ὑμᾶς, ἐπλήσθησαν πάντες πνεύματος ἁγίου, τὴν ἐπαγγελίαν τοῦ πνεύματος τοῦ ἁγίου λαβὼν παρὰ τοῦ πατρός, ἐξέχεεν, ναὸς τοῦ ἐν ὑμῖν ἁγίου πνεύματός
+- **Hebrew keys:** וַיִּפַּח בְּאַפָּיו נִשְׁמַת חַיִּים, וּפְחִי בַּהֲרוּגִים הָאֵלֶּה וְיִחְיוּ, וַתָּבוֹא בָהֶם הָרוּחַ וַיִּחְיוּ, וְנָתַתִּי רוּחִי בָכֶם וִחְיִיתֶם
 - **Verse keys:** Luke 1:34–35; 3:21–23; 4:18–19; 1 Pet 1:19; Heb 4:15; John 20:22; Gen 2:7; Ezek 37:9–10, 14; John 3:3–8; 1 Cor 6:19; Acts 1:8; 2:1–4, 32–33
 - **Kind:** closure
 - **Claim:** Read together, the texts give one sequence for the Firstborn: conceived by the Holy Spirit's coming upon Mary, the one fathered being holy and called Son of God (Luke 1:35); tempted in all things in likeness, without sin (Heb 4:15), His blood the blood of a lamb unblemished and spotless (1 Pet 1:19); at about thirty, at His beginning, the Holy Spirit descended upon Him and He proclaimed the anointing (Luke 3:22–23; 4:18); risen, He breathed on His disciples and said, "Receive the Holy Spirit" (John 20:22); exalted at God's right hand, He received the promise of the Holy Spirit from the Father and poured out this which you both see and hear — power, when the Holy Spirit has come upon them, for witness (Acts 2:33; 1:8; 2:4). Standing as Witnesses alongside the upper room: God breathing the breath of life into the man (Gen 2:7) and the breath entering the slain, who lived (Ezek 37:9–10), with the promise "I will put My Spirit within you and you will live" (Ezek 37:14); and birth from above by the one πνεῦμα that blows where it wishes (John 3:3–8).
@@ -1605,12 +1617,13 @@ stand as unverified and do not count toward a proposal's approval.
   - Why the flesh's mind is death (Rom 8:7): διότι τὸ φρόνημα τῆς σαρκὸς ἔχθρα εἰς θεόν, τῷ γὰρ νόμῳ τοῦ θεοῦ οὐχ ὑποτάσσεται, οὐδὲ γὰρ δύναται· — "because the mind set on the flesh is hostile toward God; for it does not subject itself to the law of God, for it is not even able to do so," The reason is given with διότι, "because": the flesh's way of thinking is ἔχθρα, hostility, directed εἰς θεόν, toward God. Then two statements about it and God's law: it does not submit itself (οὐχ ὑποτάσσεται, present tense), and οὐδὲ γὰρ δύναται — it is not even able. The verse states both, in this order: it does not submit, and it is not able.
   - The same inability, stated of the people (Rom 8:8): οἱ δὲ ἐν σαρκὶ ὄντες θεῷ ἀρέσαι οὐ δύνανται. — "and those who are in the flesh cannot please God." What 8:7 says of the mind, 8:8 says of the ones who are ἐν σαρκὶ, in the flesh: οὐ δύνανται, they cannot — and the thing they cannot do is ἀρέσαι, to please, with God in the dative (θεῷ). Within this set, that is the last word on the flesh side: not a command, but a stated cannot.
 - **The close (settled):** (1) At these verses "flesh" names one of the two sides of 8:5, and it has a way of thinking of its own — it is not mere body-stuff: the dictionary files σάρξ at every occurrence here under [26.7], the aspect of human nature that contrasts with the spiritual, and the passage's own predicates for that side are thinking, hostility, non-submission, and inability. (2) The flesh's way of thinking does not submit, and it cannot: the text says it does not submit itself *and is not even able to* (8:7), and that those who are in the flesh *cannot* please God (8:8). What stands ruled out is stated in the passage's own words — οὐχ ὑποτάσσεται, οὐδὲ γὰρ δύναται, οὐ δύνανται: no submission from that mind, and no pleasing God from those in the flesh. (3) The other side is stated with the same noun and the same plainness: the Spirit's way of thinking is life and peace (8:6) — and "the Spirit" at these verses is the Holy Spirit under His title filing [12.18], not the man's own inner being under another name; the contrast is not between two parts of one man but between the two sides of 8:5 — κατὰ σάρκα and κατὰ πνεῦμα.
-- **Honesty clause:** (1) The stub is retired whole, and its old title, "The Default Posture of the Flesh (Independent Self-Reliance)," is retired with it; the parts this build drops are named in the build record above the entry — the severed-spirit mechanism, the "instincts" sentence, and the ἁμαρτία sentence, whose subject stands closed at KB041 (the personification) and KB042 (the article) and is not re-argued here. Craig's settled anthropology — "We are not dual natured. We are a person in a body that has not yet been redeemed, with a mind that is in the process of being renewed" — is the ruling this re-cut was made under; its own ground is KB049, where Rom 8:13 and Rom 12:2 are spent, and it is pointed to there, not spent as a receipt of this set. The heart's bent (יֵצֶר, Gen 6:5; 8:21) stands closed at KB061 and is likewise pointed to, not re-spent. (2) The pasted context is not spent: Romans 8:1–4 and 8:9–11 stand in the paste bank as this passage's own frame — Romans 8 beyond this set is pointed to, not quoted: 8:9–10 stands in the pasted sets of KB024 and KB090 — and no sentence in this entry rests on a verse outside the set as it now stands, 8:5–8. In particular, δικαίωμα at 8:4 is filed [33.334], a filing of its own, different from both of Romans 5's filings ([56.34] at 5:16; [88.14] at 5:18, KB061); it is not spent here, and nothing in this entry joins the filings. (3) φρονέω at 8:5 is double-filed ([30.20] and [87.12]); the entry labels the fork and takes neither filing as the sense. The chain rests the sorting on the verse's own κατὰ contrast and on the noun φρόνημα that the next two verses take up under its single filing, not on choosing one of the verb's two filings. (4) φρόνημα's whole New Testament set is four occurrences, all under the one filing [26.15]: twice at Rom 8:6, once at 8:7, and once at 8:27. The 8:27 occurrence stands OUTSIDE this entry's set — fenced here, and spent nowhere in this entry: there the word names the Spirit's own way of thinking, whose work in its passage is pleading for the saints (Rom 8:26–27, pasted by Craig 2026-11-01, banked at hidden_files/kb063-paste-bank-supplement-2026-11-01.md) — the same word under the same filing, but a different subject from the man's mind this entry is about, and Craig ruled it out of the set on that ground (2026-11-01). An earlier note said the word occurs nowhere else in the New Testament; that note was wrong, and the correction stands here so the error is not repeated. (5) These four verses name no Christians, no believers, and no church: they name οἱ κατὰ σάρκα ὄντες (8:5) and, at 8:8, οἱ ἐν σαρκὶ ὄντες, set against οἱ κατὰ πνεῦμα (8:5), and this entry does not assign any named group to either side; who stands on the Spirit side, and how a man comes to stand there, these four verses do not say; the context that does address the readers' side is 8:9–11, at KB024 and KB090. (6) The NASB's "in accord with" renders κατὰ with the accusative at 8:5, and its "mind set on" renders the noun φρόνημα; the entry's claims rest on the Greek — the κατὰ phrases, the one noun on both sides, ἔχθρα, ὑποτάσσεται, and the two δύναμαι statements (δύναται at 8:7; δύνανται at 8:8) — and not on either English phrase. The asterisks in Craig's paste are Logos export artifacts and stand in no quotation here. (7) The dictionary's definition of φρόνημα, quoted in the filings, carries its own general note on the word — "often with the implication of being wise and provident." That implication is the dictionary's word-level note, not a statement about the flesh's way of thinking at 8:6–7; what that way of thinking is, the verses state themselves: death, and hostility toward God.
+- **Honesty clause:** (1) The stub is retired whole, and its old title, "The Default Posture of the Flesh (Independent Self-Reliance)," is retired with it; the parts this build drops are named in the build record above the entry — the severed-spirit mechanism, the "instincts" sentence, and the ἁμαρτία sentence, whose subject stands closed at KB041 (the personification) and KB042 (the article) and is not re-argued here. Craig's settled anthropology — "We are not dual natured. We are a person in a body that has not yet been redeemed, with a mind that is in the process of being renewed" — is the ruling this re-cut was made under; its own ground is KB049, where Rom 8:13 and Rom 12:2 are spent, and it is pointed to there, not spent as a receipt of this set. The heart's bent (יֵצֶר, Gen 6:5; 8:21) stands closed at KB061 and is likewise pointed to, not re-spent. (2) The pasted context is not spent: Romans 8:1–4 and 8:9–11 stand in the paste bank as this passage's own frame — Romans 8 beyond this set is pointed to, not quoted: 8:9–10 stands in the pasted sets of KB024 and KB090 — and no sentence in this entry rests on a verse outside the set as it now stands, 8:5–8. In particular, δικαίωμα at 8:4 is filed [33.334], a filing of its own, different from both of Romans 5's filings ([56.34] at 5:16; [88.14] at 5:18, KB061); it is not spent here, and nothing in this entry joins the filings. (3) φρονέω at 8:5 is double-filed ([30.20] and [87.12]); the entry labels the fork and takes neither filing as the sense. The chain rests the sorting on the verse's own κατὰ contrast and on the noun φρόνημα that the next two verses take up under its single filing, not on choosing one of the verb's two filings. (4) φρόνημα's whole New Testament set is four occurrences, all under the one filing [26.15]: twice at Rom 8:6, once at 8:7, and once at 8:27. The 8:27 occurrence stands OUTSIDE this entry's set — fenced here, and spent nowhere in this entry: there the word names the Spirit's own way of thinking, whose work in its passage is pleading for the saints (Rom 8:26–27, pasted by Craig 2026-11-01) — the same word under the same filing, but a different subject from the man's mind this entry is about, and Craig ruled it out of the set on that ground (2026-11-01). An earlier note said the word occurs nowhere else in the New Testament; that note was wrong, and the correction stands here so the error is not repeated. (5) These four verses name no Christians, no believers, and no church: they name οἱ κατὰ σάρκα ὄντες (8:5) and, at 8:8, οἱ ἐν σαρκὶ ὄντες, set against οἱ κατὰ πνεῦμα (8:5), and this entry does not assign any named group to either side; who stands on the Spirit side, and how a man comes to stand there, these four verses do not say; the context that does address the readers' side is 8:9–11, at KB024 and KB090. (6) The NASB's "in accord with" renders κατὰ with the accusative at 8:5, and its "mind set on" renders the noun φρόνημα; the entry's claims rest on the Greek — the κατὰ phrases, the one noun on both sides, ἔχθρα, ὑποτάσσεται, and the two δύναμαι statements (δύναται at 8:7; δύνανται at 8:8) — and not on either English phrase. The asterisks in Craig's paste are Logos export artifacts and stand in no quotation here. (7) The dictionary's definition of φρόνημα, quoted in the filings, carries its own general note on the word — "often with the implication of being wise and provident." That implication is the dictionary's word-level note, not a statement about the flesh's way of thinking at 8:6–7; what that way of thinking is, the verses state themselves: death, and hostility toward God.
 - **Rival chain (stated fairly):** (a) The body-only reading: "the flesh" in Romans 8 is the physical body, and the passage is about bodily life against spiritual life. Answered: at every occurrence in this set the dictionary files σάρξ [26.7], the aspect of human nature contrasting with the spiritual — not under its body senses — and the passage's own predicates settle what the word is doing here: this flesh has a φρόνημα, a way of thinking (8:6–7), is hostile toward God, and does not submit to His law. What the body itself awaits is another text's statement (Rom 8:23, spent at KB049 and KB045), not this set's. (b) The self-improvement reading: the mind set on the flesh is a bad habit of thought that the self can retrain — by effort, discipline, or resolve — into submitting to God and pleasing Him. Answered in the passage's own strongest words: οὐχ ὑποτάσσεται, it does not submit; οὐδὲ γὰρ δύναται, it is not even able to (8:7); οὐ δύνανται, those in the flesh cannot please God (8:8). The passage states an inability twice, of the mind and of the people; a program that promises to fix that mind with that mind is answered before it starts. (c) The two-tenants reading: the passage describes two selves living in the believer at once, a flesh-self and a Spirit-self, each with its own mind. Answered: the passage names no selves and no tenants; its subjects are the ones who are according to the flesh and the ones who are according to the Spirit (8:5), and its noun on both sides is one φρόνημα, a way of thinking — a man stands on a side, he is not two men. The one-person anthropology is closed on its own ground at KB049, and the personified agent of Romans 6–7 is ἡ ἁμαρτία at KB041 — neither is re-argued here, and neither is needed to see that this set spends neither word for a second self. (d) The man's-own-spirit reading: "the Spirit" side of the contrast is the believer's own spirit, his better part, thinking better thoughts. Answered by the filing: πνεῦμα at 8:5 and 8:6 is filed [12.18], the title — Spirit, Spirit of God, Holy Spirit — not [26.9], the man's inner being; and the verse's own parallel keeps the sides personal in different ways: the things *of the flesh* against the things *of the Spirit*. The man's own spirit has its own texts and its own entry (KB049); it is not the πνεῦμα of these verses.
 
 ### Two Humanities: Two Heads, Death and New Creation
 
 - **ID:** KB064
+- **Greek keys:** Ἀδάμ, ὁ ἔσχατος Ἀδάμ, ὁ παλαιὸς ἄνθρωπος
 - **Kind:** closure
 - **Claim:** In Paul's supplied texts, mankind stands under two heads — Adam, by
   whose trespass the many were constituted sinners and death passed to all, and
@@ -2026,6 +2039,9 @@ stand as unverified and do not count toward a proposal's approval.
 ### The Commissioned Household (ἀποστέλλω)
 
 - **ID:** KB068
+- **Facet of:** none
+- **Greek keys:** ἀποστέλλω, ἀπέστειλας
+- **Verse keys:** John 5:19; 5:21–27; 5:30; 6:54–55; 6:56–57; 6:58; 12:44–45; 12:47–48; 12:49–50; 14:10; 14:12–14; 15:4–5; 15:26–27; 17:18; 17:20–23; 20:21; 20:22–23
 - **Kind:** closure
 - **Claim:** In John, the disciples are sent on the same pattern as the Son's
   own sending — καθὼς, "as" — and in both cases the sent one does not act from

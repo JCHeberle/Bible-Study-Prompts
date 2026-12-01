@@ -77,11 +77,15 @@ No biblical text outside this group (and its shared sentence header, if any) is 
 
 The Required Output Skeleton is:
 
-**Stage 2 Linguistic Audit – Group N (verses X–Y)** **Part A – Translation Mismatches** **Part B – Word Meanings** **High-Frequency Lexeme Protocol** **Vocabulary & Canonical Routing**
+**Stage 2 Linguistic Audit – Group N (verses X–Y)** **Part A – Translation Mismatches** **Part B – Word Meanings** **High-Frequency Lexeme Protocol** **Vocabulary & Canonical Routing** **Limits and exclusions** (always last)
+
+**Every item is graded.** Every Part A and Part B item ends with one grade: "flattens" or "watch." A Part A item graded "watch" says why the English loses nothing; without that sentence the audit fails the Stage 2 check. "Flattens" means the English flattens, distorts, or reroutes the force of the Greek (or Hebrew), or the printed word is a high-occupancy shell that will take the ordinary reader the wrong way unless the first-century meaning stands next to it; "watch" means it does not now, but the context could still tip it.
+
+**The word test.** Of each load-bearing English word, ask: (1) Does this one English word stand for several Greek or Hebrew words? (2) Has it taken on later church or popular meanings? (3) Is it a transliterated religious loan-word? If so, flag the word in Part B (not Part A), graded like any flag. The entry names its source (the lexicon shelf in Rule 1.2, or the Knowledge Base), or says it rests on the worker's own knowledge only. An entry that rests only on the worker's own knowledge may be graded "watch" and nothing higher until a source is named.
 
 The Stage 2 Manager reads the full Stage 1 Outline each time a group is supplied and gives the worker only the location extract named in Rule 1.2. The Stage 1 group table sets the groups; Stage 2 does not decide boundaries or splits. If the supplied processing group spans two Stage 1 sections, that is a boundary fact: name the two locations and stop. Section titles, hinge interpretation, and the teaching conversion belong to Stage 3\. Splitting a group that straddles a section boundary belongs to Integration only (Rules 3.0) — it is not Stage 2's or Stage 3's job.
 
-Stage 2 labor is mismatch, flattened force, forced lexemes, tiering, and Witness routing for this group. It is not exposition.
+Stage 2 labor is mismatch, flattened force, forced lexemes, tiering, and Witness routing for this group. It is not exposition. Place NA28 critical-apparatus sigil notices exclusively in Limits and exclusions (and Part B only when a specific variant mark bears on an entry), never in Part A.
 
 ---
 
@@ -116,7 +120,7 @@ Stage 3 takes that understanding and writes a modern thought-for-thought interpr
 
 Use as many ordinary English words as that reader needs. Brevity is not the virtue. Sight is.
 
-**Why `What it says` uses full phrases instead of a single slick synonym (Never "polish" away the sight):** Published English Bibles look smooth only because the translators silently amputated half of the Greek word's range or picked one side of an open grammatical form to keep the line short. **What it says** is not competing with the NASB for brevity; its job is to hand the English reader the full, un-amputated sight of what a first-century hearer actually heard—including both sides when the Greek genuinely leaves both open (e.g., `"condemned by himself, whether by his own verdict or by his own actions"` or `"gracious, forbearing, fair-minded"`). Never "polish" or shorten a restatement by trimming away the very sight it was built to recover.
+**Why `What it says` uses full phrases instead of a single slick synonym (Never "polish" away the sight):** Published English Bibles look smooth only because the translators silently amputated half of the Greek word's range or picked one side of an open grammatical form to keep the line short. **What it says** is not competing with the NASB for brevity; its job is to hand the English reader the full, un-amputated sight of what a first-century hearer actually heard—including both sides when the Greek genuinely leaves both open (e.g., `"condemned by himself, whether by his own verdict or by his own actions"` or `"gracious, forbearing, fair-minded"`). Never "polish" or shorten a restatement by trimming away the very sight it was built to recover. Distinguish a unified semantic gap (where no single English word carries the Greek sense, as in `"gracious, forbearing, fair-minded"`) from a Stage 2 open lexical fork (`Rule 2.68`): when a faithful single English verb or phrase already repairs the translation shift and an Earned Barrier carries the full open range right below (e.g., `"will shepherd them"` for `"will be their shepherd"`, or `"will wipe away"` for `"will wipe"`), keep the single action in **What it says** rather than piling multiple verbs together; and whenever an open fork genuinely must stand inside **What it says** because no single word avoids taking a side, state it disjunctively (`"or"`, `"whether ... or ..."`)—never with `"and"`, which turns an open fork into a forced double assertion.
 
 **Restatement self-test.** Build the restatement clause by clause from what's printed — fluent sentences smuggle in what the Greek never said: an intensive with no pronoun, background with no clause. Unpacking is legitimate (more English words for the same Greek claim, including what English grammar needs to say it); adding is not (an English claim with no Greek counterpart). Where the Greek is silent, the English is silent; what the clause doesn't carry waits for the teaching. Before printing it, the chat runs three checks and honors what they find:
 
@@ -152,6 +156,14 @@ After the current group’s Stage 2 audit has been opened and internalized, and 
 That page names the event, the speakers, the force of the words, and what those words did in the room. As many ordinary sentences as the verses require for coverage — every clause rendered, no padding; there is no sentence quota. **This is a mandatory visible halt.** Print it in the chat. Do not begin Barriers or teaching until the user accepts the restatement or amends it. The accepted restatement is printed in the finished document under the bold label **What it says**, directly after the verse blockquote and before the Translation Barrier (Style Guide §5a).
 
 The teaching is written from the accepted restatement. The audit is then closed as a voice source. After the teaching is drafted, the audit may be reopened only to check that a named force was not dropped. It is not the prose model.
+
+**Gate order.**
+
+1. Step 3A. Write What it says only, print it, and halt.
+2. Gate 3A. The user approves the final wording. Any amended wording is printed again and halts again. Approving a change is not approval to move on.
+3. Step 3B. Draft the full piece in a scratch file, with its worker-notes disposition and departure-check lines. The group File is not written yet.
+4. Typed reviewers check the draft. Every reviewer's packet includes Rule 2.65 and the Style Guide omission rule. Their verdicts are kept word for word in the worker notes and shown to the user at Gate 3B.
+5. Gate 3B. The user says "Approved. Write the File." Only then is the File written, and any call he settled becomes a passage ruling before the next group's packet is built.
 
 **Register at the Stage 3 authorization**
 
@@ -319,7 +331,7 @@ Trust the hole. Cut this piece. Stop.
 
 Stage 2 processing groups are audit labor. They exist so the Greek can be checked in 2-verse groups. They are not the outline. They are not the reader’s major sections. They are not a reason to print a Translation Barrier.
 
-**What the teaching page follows**
+**What the Working Draft follows**
 
 - Stage 1 major movements become the Roman-numeral sections (`## I.`, `## II.`).  
 - Stage 1 internal beats may become bold thematic titles inside that section, when a title helps the reader anticipate the subject or keeps a long teaching from becoming a wall. Those beats are content turns. A beat does not require a title.  
@@ -335,6 +347,12 @@ A Barrier line is allowed only when at least one of these is true:
 - The printed word is a high-occupancy shell that will take the ordinary reader the wrong way unless the first-century meaning stands next to it.
 
 A Stage 2 Part A notice is not enough. Stage 2 may mark a word because it is worth watching. If the supplied English version already said that word truly, the mark stays in the audit. It does not become a glossary line. If the reader still needs the picture — a wedding as a multi-day feast, the third day sitting on chapter 1 — that picture belongs in the teaching sentences, not in a Barrier that pretends the English was wrong.
+
+**Every Stage 2 flag gets a written decision.** No flag is ignored. Each flag the Stage 2 audit raised gets one disposition line in the worker notes, never on the page: carried in the Barrier, in **What it says**, in the **Observations**, or left in the audit — with a reason drawn from the passage. A flag alone does not make a Barrier. An item Stage 2 graded "flattens" is carried unless the user waives it; an item graded "watch" may be promoted by context; the promotion is recorded in that flag's disposition line, with the reason drawn from the passage. The flags are a floor, not a ceiling: Stage 3 and the user can add a Barrier the audit did not flag.
+
+**When What it says changes a word.** When **What it says** changes a word of the supplied English version for a meaning reason, weigh whether a reader comparing the supplied English version with **What it says** would be left guessing why, or still pulled the wrong way by the printed word; if so, write a Barrier. The worker-notes line gives the reason either way. At Gate 3B, and again in the Integration essential-prose pass, check every departure of **What it says** from the supplied English version: every meaning-bearing change has its own notes line; pure smoothing goes in one closing line that lists the words.
+
+**Left in the audit, and settled calls.** Every "left in the audit" line goes to one chapter-level list: Stage 3 adds its lines at "Approved. Write the File."; Integration works the list and records the user's decisions beside it. The list is internal and never reaches the page. A call the user settles at Gate 3A or Gate 3B becomes a passage ruling before the next group's packet is built. A ruling names its Greek (or Hebrew) word; a related form is reargued only by naming the earlier ruling and saying what differs.
 
 These Barrier lines are named because the model writes them when they are left unnamed:
 
@@ -415,7 +433,7 @@ Related contrast, not a new creed: Romans 6, Romans 7:4–6, Hebrews 10, and Gal
 
 ### 2.66 \[CHAPTER ORCHESTRATOR / INTEGRATION\] The chat that holds the whole chapter checks the boundaries
 
-A group working chat opens its own 2 verses (plus any shared sentence header and the book already under the reader). Still, no isolated group chat sees how a later group in the same chapter was drafted. The chat that holds the whole chapter — the Orchestrator or Integration chat that divided the work and knows where the boundaries fall — checks every sense-decision (every gloss, Barrier line, and rendering choice that fixes a word's sense) against the adjoining verses on both sides of each boundary before the work is approved.
+A group worker opens its own 2 verses (plus any shared sentence header and the book already under the reader). Still, no isolated group worker sees how a later group in the same chapter was drafted. The chat that holds the whole chapter — the Orchestrator or Integration chat that divided the work and knows where the boundaries fall — checks every sense-decision (every gloss, Barrier line, and rendering choice that fixes a word's sense) against the adjoining verses on both sides of each boundary before the work is approved.
 
 Where a Stage 2 boundary cuts a continuous Greek or Hebrew sentence, the Orchestrator supplies the full sentence to both groups as visible syntactic context (Rule 1.0) and resolves all sense-decisions across the entire sentence before approval.
 
@@ -448,7 +466,7 @@ Before Stage 3 is approved, the whole-chapter chat runs these checks on every Gr
 1. The Rules 2.05 first-century restatement was accepted by the user before Barriers and teaching were written.  
 2. Every audit flag (Part A and Part B) the audit raised is honored or explicitly answered in the prose.  
 3. The boundary check (Rules 2.66) is done at every group boundary.  
-4. Repeated phrases across the chapter and book are compared word for word. A changed small word — ἐν become ἐπί — is noticed, not smoothed; an identical title phrase — `τοῦ σωτῆρος ἡμῶν θεοῦ` — is kept consistent.  
+4. Repeated phrases across the chapter and book are compared word for word. A changed small word — ἐν become ἐπί — is noticed, not smoothed; an identical title phrase — `τοῦ σωτῆρος ἡμῶν θεοῦ` — is kept consistent. The same pass asks the three word-test questions of each load-bearing English word across the whole chapter: does one English word stand for several Greek or Hebrew words, has it taken on later church or popular meanings, is it a transliterated religious loan-word? A word caught here that has no disposition line yet is added to the chapter's left-in-the-audit list and brought to the user; a Barrier or a wording change follows only on his decision.  
 5. Every Barrier headword is the index pair (Rules 2.72) whose first element matches a bolded term in the quoted passage it stands over. A Barrier whose rendering keeps the word unchanged carries the single word.  
 6. Material composed during integration goes through the same checks. Assembly is not exempt.
 
@@ -518,6 +536,8 @@ Integration runs in this order:
 
 Review handling: answer each question against the Stage 2/3 artifacts before diagnosing — a correction that fails an artifact's check sends the fix to the failed stage's file first, then to the draft.
 
+**The chapter's left-in-the-audit list.** Integration rereads the chapter's list of Stage 2 flags left in the audit with the whole chapter in view, brings the user the calls he can judge, and records his decision beside each line. The list and its decisions stay in the worker's files, never in the Working Draft.
+
 What the essential-prose pass does:
 
 - Leaves each new unit to begin as itself.  
@@ -525,7 +545,8 @@ What the essential-prose pass does:
 - Keeps a majority-report correction at first arrival (first appearance in the Working Draft's reading order). Later units may point back in a clause.  
 - Where a word unpacked in an earlier Barrier returns in a later unit with a local translation flattening of its own, keep a brief Barrier bullet for that local flattening, with a one-line pointer back to the verse where the word first arrived.  
 - Leaves the writer’s own returns audible. Those are the argument, not scaffolding.  
-- Leaves Translation Barriers only where Rules 2.65 still allows them. Drop a Barrier that is only a Stage 2 notice. The teaching spends the meaning.  
+- Leaves Translation Barriers where Rules 2.65 allows them. A Stage 2 flag alone does not keep a Barrier, and a word Stage 2 graded "flattens" stays carried — in a Barrier, in What it says, or in the Observations — unless the user waived it. A Barrier whose meaning the supplied English version already carries correctly is brought to the user to drop; if he agrees, its disposition line goes to the chapter's left-in-the-audit list with his decision beside it. The teaching spends the meaning.  
+- Runs the departure check again with the whole chapter in view: every meaning-bearing change What it says makes from the supplied English version has its own worker-notes line; pure smoothing shares one closing line that lists the words.  
 - Lets method-tics drop once the reader already knows the move (“Start with the words already on the page,” “Meet the printed English”).
 
 These cuts are named because the model writes them when they are left unnamed:
@@ -629,6 +650,8 @@ No stage before Integration places cross-book witness verses. Stage 2 never open
 **Pushback, not prohibition.** The check runs when the comment is proposed in the Integration dialogue: where the text supports the echo, where the echo would go beyond the text, whether the text leaves room for it, and whether the reader needs it to live the verse or the teacher is enjoying the verse. If the user suggests a hearing that does not add to what is written, the drafter pushes back and names the miss. The pushback is not a veto: the user decides. What survives the check may be taught; what does not is set aside or reframed. The woven unit goes neither against the text nor past it, except the 3.3 close, which is past the verse by permission and still not against it. The Lloyd-Jones test is this gate. It is not printed under the unit.
 
 **Weaving.** If a hearing is kept, it is woven as one contained unit with the verse block whose hearing it carries: after that block's teaching, and after its Witness block if it has one. The heading is the fixed `### Alongside this` (no bold inside the heading), marked once per unit, never per sentence.
+
+**Earlier placements (first arrival).** When a single hearing applies to two or more verse blocks in the same chapter, place the full `### Alongside this` unit at the **first block that raises the question or theme**, rather than repeating it later. At any later block in the same chapter where the same theme returns, a brief one-sentence `### Alongside this` back-pointer may refer the reader to that earlier placement (e.g., *"The same 'out of' returns here across every nation, tribe, people, and tongue—see the Alongside this unit at 7:4."*). If a later block adds something the earlier unit did not say, that addition alone may be woven there beside the back-pointer, and nothing already said is repeated. Place the unit at the first verse that raises the question or theme; wait for a later verse only when the earlier verse has not yet raised the question the hearing answers.
 
 ### 3.4 \[CHAPTER ORCHESTRATOR / INTEGRATION\] Re-rendering never re-adjudicates
 
