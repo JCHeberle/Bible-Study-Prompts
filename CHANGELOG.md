@@ -4,6 +4,16 @@ All notable changes to the 1st-Century Contextual Framework are recorded here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 Framework versions track the constitution; the companion files carry dates.
 
+## [10.0] - 2026-12-23
+
+### Changed
+
+The constitution remains v10.0. The Standing Rules and the Style Guide titles are now 12-23-2026. This round sets how Stage 2 may nominate licensed-lexicon lookups, and how **What it says** handles an open word fork.
+
+- **Framework_Standing_Rules.md:** Rule 1.2 adds **Licensed-lexicon nominations (BDAG / Louw-Nida / HALOT).** Stage 2 may nominate zero to three licensed-lexicon lookups; zero is a complete answer, and three is a cap, never a quota. A nomination must be a lexicon question; a grammar question does not qualify. Nominations are written to a sidecar file, `<Book>-<Chapter>-Group-<N>-nominations.md`, labeled UNVERIFIED, never inside the audit, never passed into Stage 3, and never left only in chat. Pointer sentences are stripped when the Stage 3 packet is built. A Greek nomination names the lexicon's index or lemma form, together with the occurring form and the verse. A HALOT nomination is named by the English citation search the user runs in Logos, for example "Qoh 8:17". The shared lexicon archive is checked first. In Strict Mode, licensed lookups happen only at Stage 2 / Gate 2 and at Integration / Gate 4.
+- **What it says commits.** The Rule 2.05 paragraph is rewritten. **What it says** hands the reader the sense the clause selects. For an open lexical fork it commits to one thought-for-thought sense, never "X or Y" and never "and". The other sense is discussed in the Translation Barrier or the Observations directly below, and where the fork is real that discussion is owed. Disjunctive phrasing is reserved for structural or syntactic forks, for example "condemned by himself, whether by his own verdict or by his own actions".
+- **Exegesis_Style_and_Format_Guide.md:** Section 5a carries the same rewritten paragraph as Rule 2.05.
+
 ## [10.0] - 2026-12-01
 
 ### Changed
