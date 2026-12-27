@@ -4,6 +4,16 @@ All notable changes to the 1st-Century Contextual Framework are recorded here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 Framework versions track the constitution; the companion files carry dates.
 
+## [10.0] - 2026-12-27
+
+### Changed
+
+The constitution remains v10.0. The Standing Rules and the Style Guide titles are now 12-27-2026. This round closes the syntactic "or" hedge in **What it says** and names unified diamonds as distinct from rival-sense forks.
+
+- **Framework_Standing_Rules.md:** Rule 2.05 is rewritten. When a word or clause carries an open fork — lexical or syntactic — and a Translation Barrier or **Observations** directly below carries the other reading, **What it says** commits to the one clear, complete thought-for-thought phrase the context selects, never "X or Y" and never "and". For a unified diamond, a deliberate covering phrase counts as that commitment, provided it does not erase a facet the verse's own syntax carries. A Translation Barrier for a unified diamond presents the glosses as sides of one unified act, and **Observations** may not deny a facet the verse's syntax carries. Every finished **What it says** sentence is read aloud for completeness. Disjunctive phrasing is reserved for a fork where no Barrier or **Observations** below can keep the second reading open, preserving the Titus 3:11 example.
+- **Rival-sense forks and unified diamonds.** Rule 2.68 adds this bullet. A rival-sense fork is genuinely competing referents, scopes, or grammatical relations, such as γῆ as the whole earth or a specific land, and οὐρανός as the physical sky or heaven. A unified diamond is several English glosses slicing one unified original-language act or concept, receipted by ἐκδικέω with αἷμα and ἐκ at Revelation 6:10. The label is used only when lexicon-attested usage and the immediate clause syntax support one unified act or concept, never for homonyms or competing referents. "Unified diamond" is the name, so it does not collide with the Knowledge Base's existing "facet-set" term. Stage 2's Rule 2.70 scope is preserved.
+- **Exegesis_Style_and_Format_Guide.md:** Section 5a carries the same rewritten paragraph as Rule 2.05.
+
 ## [10.0] - 2026-12-23
 
 ### Changed
