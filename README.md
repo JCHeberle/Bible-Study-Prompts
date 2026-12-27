@@ -24,7 +24,7 @@ The 1st-Century Contextual Framework is a set of five Markdown documents that gu
    - Type `[ACTIVATE: Strict Mode]` to begin a full, gated exegesis of a passage (see below).
 6. **Supply your English version.** The Framework compares the original-language text with whichever English translation you name when you start a chapter. If you do not name one, it uses the NASB 2020.
 
-**A note on the full workflow.** Version 10.0 is written for agentic production: an orchestrating AI builds each worker a written, verified packet of inputs from the live files, while the human approves every gate. That orchestration tooling is not part of this repository. The five files still govern every stage, so you can study in Dialogue or Lexical Mode, walk the gated stages by hand in your own project, or review the Framework document by document.
+**A note on the full workflow.** Version 10.1 is written for agentic production: an orchestrating AI builds each worker a written, verified packet of inputs from the live files, while the human approves every gate. That orchestration tooling is not part of this repository. The five files still govern every stage, so you can study in Dialogue or Lexical Mode, walk the gated stages by hand in your own project, or review the Framework document by document.
 
 ---
 
@@ -32,7 +32,7 @@ The 1st-Century Contextual Framework is a set of five Markdown documents that gu
 
 | File | Purpose | Version |
 |---|---|---|
-| `1st-Century_Contextual_Framework.md` | The constitution: the 30–95 AD interpretation rules, operational modes, the gated three-stage protocol, Integration, and the voice and layout mandates. | v10.0 |
+| `1st-Century_Contextual_Framework.md` | The constitution: the 30–95 AD interpretation rules, operational modes, the gated three-stage protocol, Integration, and the voice and layout mandates. | v10.1 |
 | `Framework_Standing_Rules.md` | The execution keeper: how each stage and Integration applies the constitution, with every rule tagged by who it governs. | 12-27-2026 |
 | `Exegesis_Style_and_Format_Guide.md` | Tone, voice, page structure, and the required model for a Published Exegesis page, including the three registers of exegesis, witness, and exposition. | 12-27-2026 |
 | `Style_Guidelines_FewShot_Examples.md` | Short worked examples that calibrate the warm, eye-level teaching voice, pronoun choice, and family vocabulary. | 11-10-2026 |
@@ -46,7 +46,7 @@ Full exegesis is triggered with `[ACTIVATE: Strict Mode]`. The AI is never allow
 
 **Stage 1: Structural Outline.** From the original-language text (NA28 Greek for the New Testament; BHS, BHQ, or LHB Hebrew for the Old), the AI writes a deliberately broad structural outline of the passage and divides the chapter into 2-verse Processing Groups. Where a group boundary cuts a continuous sentence, the neighboring groups are tagged so each one can still see its whole sentence. *Gate 1: you approve the outline and the group table.*
 
-**Stage 2: Linguistic Audit.** Each group is audited on its own. Part A lists every place the supplied English version shifts, smooths, inflates, or flattens the Greek or Hebrew. Part B gives targeted word meanings for every flagged word, citing the dictionary's own classification and verse assignment and keeping genuine first-century forks open. Key household words and Knowledge Base entries force their own entries. *Gate 2: you review the audits and any open questions.*
+**Stage 2: Linguistic Audit.** Each group is audited on its own. Part A lists every place the supplied English version shifts, smooths, inflates, or flattens the Greek or Hebrew. Part B gives targeted word meanings for every flagged word, citing the dictionary's own classification and verse assignment and keeping genuine first-century forks open. Key household words and Knowledge Base entries force their own entries. For Old Testament chapters, a labeled LXX Witness Check then compares the group's own verses in Greek after the Hebrew analysis. *Gate 2: you review the audits and any open questions.*
 
 **Stage 3: Progressive Teaching.** For each group, the AI first writes a single plain-English paragraph, **What it says**, saying what a first-century hearer would have understood, and stops for you to accept or amend it. Then it drafts the teaching, with Translation Barriers for heavily loaded terms, drawing on the book already read but nothing from outside it. When you approve, that piece becomes the **Group file**. *Gate 3: you shape and approve each group.*
 

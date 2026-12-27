@@ -4,6 +4,25 @@ All notable changes to the 1st-Century Contextual Framework are recorded here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 Framework versions track the constitution; the companion files carry dates.
 
+## [10.1] - 2026-12-27
+
+### Changed
+
+The constitution moves from v10.0 to v10.1. The Standing Rules title remains 12-27-2026, and its header now names Framework v10.1. This round adds an OT-only LXX Witness Check to Stage 2 so workers can see the group's own Greek rendering after the Hebrew analysis, while Hebrew remains the text under exegesis.
+
+- **1st-Century_Contextual_Framework.md** (v10.0 -> v10.1, 27,800 B, `ba78e843…`): Added `**LXX Witness Check** (OT only)` to the Stage 2 Required Output Skeleton immediately before `**Limits and exclusions** (always last)`.
+- **Framework_Standing_Rules.md** (12-27-2026, 91,583 B, `a9b0a737…`):
+  - Updated the header reference from v10.0 to v10.1.
+  - **Rule 1.2 & Rule 2.70 carve-out:** For OT chapters, the LXX rendering of the group's own verses ships as a labeled witness slice consulted after the Hebrew analysis (a packet position, not a rank). Rule 2.70 explicitly carves this slice out as part of the group's supplied text rather than an outside text.
+  - **Licensed-lexicon nominations:** Rare LXX Greek fork nominations count inside the existing 0–3 per-group cap in the same sidecar file (not a separate channel).
+  - **`**LXX Witness Check** (OT only)`:** Defined as an ungraded rendering comparison (no `"flattens"`/`"watch"` grade, does not force a Translation Barrier). Agreements need no Stage 3 mention; divergences route under Rules 2.68 and 2.67.
+  - **Goal rule (Rule 2.0):** *"The Goal governs the reader's page, never the evidence table"* — the teaching goal decides what gets printed in Stage 3 and Integration, never what Stage 2 is allowed to see.
+  - **Rule 2.68 (`[STAGE 2 WORKER ONLY]`) & Rule 2.67 (Stage 3):** Same-verse LXX is Scripture in its Greek form (exegesis, not a Rule 3.3 hearing). Stage 2 logs every divergence as a stated textual fork (never a unified diamond or single-word rival-sense fork) and flags three exception classes for the user's ruling: (a) differing Hebrew parent text, (b) demonstrable flattening/missing of the Hebrew (e.g., masculinizing Qoheleth), (c) rival teachings. Under the 30–95 AD period default for ordinary renderings, Stage 3 (Rule 2.67) carries the Greek reading in `**What it says**` (bolded only where it also earns a Barrier pair under Rule 2.72 / Style Guide §5a) and states both forms and receipts in plain English in `**Observations**` (Style Guide §6, no raw script or audit machinery).
+
+### Rationale
+
+This round applies live Framework Rule 3 (**Functional Priority**) to OT Stage 2 packets so workers are no longer blind to primary ancient Greek usage while preserving Hebrew as the text under exegesis, keeping closed-input actor slicing intact across Stage 2 (Rule 2.68) and Stage 3 (Rule 2.67), and preventing bold-link/QC breakage.
+
 ## [10.0] - 2026-12-27
 
 ### Changed
