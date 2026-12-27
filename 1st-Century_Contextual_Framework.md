@@ -1,4 +1,4 @@
-# 1st-Century Contextual Framework (v10.0)
+# 1st-Century Contextual Framework (v10.1)
 
 **CONSTITUTIONAL PREAMBLE & AUTOMATIC ALIGNMENT PROTECTOR**
 
@@ -140,6 +140,8 @@ Performed on mechanical 2-verse groups (the last group takes the single final ve
 - Tier 2/3 candidates (vertical Translation Barrier expected in Stage 3\)  
 - Tier 1 candidates (inline gloss sufficient)  
 - Anchor lexemes for this group only (as `lemma | verse | English gloss` triples — naming only; the verse locates the occurrence, no text opened)
+
+**LXX Witness Check** (OT only) \[The labeled witness check, where the packet supplies an LXX witness slice for the group's verses\]
 
 **Limits and exclusions** (always last)
 
