@@ -4,6 +4,21 @@ All notable changes to the 1st-Century Contextual Framework are recorded here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 Framework versions track the constitution; the companion files carry dates.
 
+## [10.1] - 2026-12-28
+
+### Changed
+
+The constitution remains v10.1. The Knowledge Base title is now 12-28-2026. This round promotes the approved KB038 (Orgē vs. Thymos) definitions drawn from usage. Only KB038 and the title date changed; no other entry, count, filing, or chain verse moved.
+
+- **Generated_Knowledge_Base.md** (11-12-2026 -> 12-28-2026, 733,719 B, `bb66103f…`):
+  - **KB038 Definitions.** A new Definitions paragraph stands after the Claim, drawn from NT and LXX usage. `ὀργή` is **anger**: the held state — it abides, is stored up, is sworn in, and is put away; of God, the judge's anger at sin, the day of anger, and the anger believers are saved from. `θυμός` is **wrath**: anger at full heat — it fills, pours out, is drunk as a cup, is bowled and finished, and subsides — with `θυμός` sense 2 **passion** at Rev 14:8 and 18:3. NASB's "wrath" for standalone `ὀργή` is read as translation tradition; the judicial weight sits in each verse's own words.
+  - **KB038 LXX witness.** A new LXX witness paragraph stands after the close, labeled as outside the NT set. It records Rahlfs 1935 counts and MACULA Hebrew alignments: `ὀργή` chiefly אַף ('aph), `θυμός` skewing to חֵמָה (ḥēmâ), and the fused idiom for חֲרוֹן אַף (ḥărôn 'ap).
+  - **Honesty clauses and prose.** Honesty clauses (1) and (4) are synced to the new Definitions and the labeled LXX witness. Eight prose spots that rendered `ὀργή` as "wrath" now read "anger" (for example, the Claim close now reads "the wrath of the anger (Rev 19:15)"). All NASB quotations are unchanged.
+
+### Rationale
+
+Craig's directive (2026-12-28): the two words are two, not one, and how they were used defines them. A case test of all 36 `ὀργή` and 18 `θυμός` NT tokens showed no case breaks under anger/wrath as defined.
+
 ## [10.1] - 2026-12-27
 
 ### Changed
